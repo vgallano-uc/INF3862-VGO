@@ -1,7 +1,15 @@
 # INF3862-VGO
 
-Entrega 1 de INF3862, Plataformas Big Data para Data Science. El informe propone un diseño de datos para comparar horarios, recetas registradas y reseñas entre grupos de usuarios con reloj.
+Comparación de perfiles de usuarios con smartwatch para proponer qué categorías y atributos de recetas destacar.
 
-- [Informe](entregas/E1/informe.pdf)
-- [Anexo](entregas/E1/anexos/anexos.pdf)
-- [Datos del proyecto](datos/README.md)
+E1: [informe](entregas/E1/informe.pdf) y [anexo](entregas/E1/anexos/anexos.pdf).
+
+E2: [informe](entregas/E2/informe.pdf) y [notebook](entregas/E2/procesamiento.ipynb).
+
+Con Python 3.13, uv y los [datos](datos/README.md), ejecutar desde esta carpeta:
+
+```powershell
+uv sync --locked
+uv run python -m ipykernel install --prefix .venv --name inf3862-vgo
+uv run jupyter nbconvert --to notebook --execute --inplace entregas/E2/procesamiento.ipynb --ExecutePreprocessor.timeout=1200
+```
